@@ -1,21 +1,73 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# LUMINA | The Future of Autonomous Trade
 
-# Run and deploy your AI Studio app
+Lumina is a premium, motion-driven product showcase designed with a focus on high-end aesthetics and fluid user experiences. Inspired by modern SaaS and luxury automotive interfaces, Lumina leverages cutting-edge web technologies to create a cinematic browsing experience.
 
-This contains everything you need to run your app locally.
+## ✨ Features
 
-View your app in AI Studio: https://ai.studio/apps/drive/1yaUIEsoOWs1Q3t7FAm3Q7OfWxgCpsk6K
+- **Smooth Kinetic Scrolling**: Integrated with [Lenis](https://github.com/darkroomengineering/lenis) for weighted, physics-based vertical movement.
+- **Parallax Storytelling**: Multi-layered scroll animations using [Framer Motion](https://www.framer.com/motion/).
+- **Horizontal Showcase**: A custom horizontal-scrolling section for product features that breaks the vertical flow seamlessly.
+- **Glassmorphic UI**: High-contrast dark mode design with frosted glass effects and vibrant neon accents.
+- **Magnetic Interactions**: Responsive cursor effects and micro-animations for enhanced engagement.
+- **Architecture Revealed**: Dynamic "reveal" components that use scroll progress to build the interface as you browse.
 
-## Run Locally
+## 🚀 Tech Stack
 
-**Prerequisites:**  Node.js
+- **Frontend**: [React](https://reactjs.org/) + [Vite](https://vitejs.dev/)
+- **State & Motion**: [Framer Motion](https://www.framer.com/motion/)
+- **Styling**: [Tailwind CSS](https://tailwindcss.com/)
+- **Icons**: [Lucide React](https://lucide.dev/)
+- **Scrolling**: [Lenis](https://lenis.darkroom.engineering/)
+- **Language**: [TypeScript](https://www.typescriptlang.org/)
 
+## 🛠️ Project Structure
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
-# Lumina
+```bash
+src/
+├── assets/          # Project assets (images, fonts, etc.)
+├── components/      # Reusable UI components (Hero, Navbar, FeatureScroll, etc.)
+├── pages/           # Page-level components
+├── services/        # Logic and API services
+├── types.ts         # TypeScript definitions
+├── App.tsx          # Main Application shell
+└── index.tsx        # Entry point
+```
+
+## 🏁 Getting Started
+
+### Prerequisites
+
+- Node.js (Latest LTS version)
+- npm or yarn
+
+### Installation
+
+1. **Clone the repository**:
+   ```bash
+   git clone https://github.com/SAIFUL-SIFAT/Lumina.git
+   ```
+
+2. **Navigate to the project**:
+   ```bash
+   cd Lumina
+   ```
+
+3. **Install dependencies**:
+   ```bash
+   npm install
+   ```
+
+4. **Launch the development server**:
+   ```bash
+   npm run dev
+   ```
+
+The application will be available at `http://localhost:3000`.
+
+## 📄 License
+
+This project is licensed under the MIT License - see the LICENSE file for details.
+
+---
+
+Designed and Built by [SAIFUL-SIFAT](https://github.com/SAIFUL-SIFAT)

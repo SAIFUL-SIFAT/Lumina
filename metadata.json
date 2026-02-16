@@ -1,0 +1,7 @@
+{
+  "name": "Lumina Editions 2026",
+  "description": "A high-performance product showcase inspired by Shopify Editions, featuring smooth scroll animations, horizontal transitions, and an AI-powered trend consultant.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
